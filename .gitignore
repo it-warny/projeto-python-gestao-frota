@@ -1,0 +1,19 @@
+# Ambientes Virtuais
+.venv/
+venv/
+ENV/
+env/
+
+# Ficheiros de Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ficheiros de IDE (PyCharm, VSCode)
+.idea/
+.vscode/
+
+# Ficheiros de Base de Dados (Opcional, mas boa prática para projetos maiores)
+# Para este projeto, vamos comentar a linha abaixo para que a BD seja enviada.
+# *.db
